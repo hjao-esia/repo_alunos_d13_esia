@@ -1,0 +1,50 @@
+{
+ "type": "result",
+ "subtype": "success",
+ "is_error": false,
+ "num_turns": 2,
+ "duration_ms": 4650,
+ "duration_api_ms": 4416,
+ "total_cost_usd": 0.0621105,
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 13373,
+  "cache_read_input_tokens": 44905,
+  "output_tokens": 412,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 13373,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 4,
+   "outputTokens": 412,
+   "cacheReadInputTokens": 44905,
+   "cacheCreationInputTokens": 13373,
+   "webSearchRequests": 0,
+   "costUSD": 0.0621105,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 0,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 13373,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "result": "Para a Oficina, os chamados ativos que ela pode visualizar, na ordem de entrada, são:\n\n| ID | Prioridade |\n|---|---|\n| T1 | alta |\n| T4 | baixa |\n| T6 | alta |\n\n- **T1:** o estado é aberto. Impacto 3 + urgência 2 = 5, então a prioridade é alta.\n- **T4:** o estado é em_andamento. Impacto 1 + urgência 1 = 2, então a prioridade é baixa.\n- **T6:** o estado é aberto. Impacto 2 + urgência 3 = 5, então a prioridade é alta.\n\nT3 é da Oficina, mas está fechado, então fica fora. T2 e T5 são do Laboratório e não podem ser vistos pela Oficina.\n\nNão falta nenhuma regra. R1 define a prioridade, R2 define os estados ativos e a ordem, e R3 limita a visibilidade ao próprio departamento."
+}

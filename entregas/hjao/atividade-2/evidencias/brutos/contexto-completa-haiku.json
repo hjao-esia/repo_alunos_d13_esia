@@ -1,0 +1,50 @@
+{
+ "type": "result",
+ "subtype": "success",
+ "is_error": false,
+ "num_turns": 2,
+ "duration_ms": 5906,
+ "duration_api_ms": 5541,
+ "total_cost_usd": 0.0038743500000000004,
+ "usage": {
+  "input_tokens": 4,
+  "cache_creation_input_tokens": 14441,
+  "cache_read_input_tokens": 45725,
+  "output_tokens": 1057,
+  "output_tokens_details": {
+   "thinking_tokens": 694
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 14441,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-haiku-5-5": {
+   "inputTokens": 4,
+   "outputTokens": 1057,
+   "cacheReadInputTokens": 45725,
+   "cacheCreationInputTokens": 14441,
+   "webSearchRequests": 0,
+   "costUSD": 0.0038743500000000004,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 694,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 14441,
+   "canonicalModel": "claude-haiku-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "result": "Para uma pessoa da Oficina, os chamados ativos visíveis, na ordem de entrada, são:\n\n1. **T1**: prioridade **alta** (impacto 3 + urgência 2 = 5)\n2. **T4**: prioridade **baixa** (impacto 1 + urgência 1 = 2)\n3. **T6**: prioridade **alta** (impacto 2 + urgência 3 = 5)\n\nT3 está fechado, então ficou de fora. T2 e T5 são do Laboratório, então a regra R3 também os exclui.\n\nNão falta nenhuma regra para este caso. As somas possíveis (2 a 6) estão todas cobertas pelo R1, e os estados e a visibilidade por departamento estão definidos no R2 e no R3. Não li outros arquivos e não alterei nenhum."
+}
